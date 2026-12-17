@@ -1,0 +1,7 @@
+{
+  "id": "win-log-cleared",
+  "title": "Windows olay gunlugu temizlendi",
+  "level": "critical",
+  "mitre": "T1070.001",
+  "detection": {"sel": {"event": "win_log_cleared"}}
+}

@@ -1,0 +1,7 @@
+{
+  "id": "offensive-tool",
+  "title": "Saldiri araci calistirildi",
+  "level": "critical",
+  "mitre": "T1059",
+  "detection": {"sel": {"process|re": "(?i)(mimikatz|psexec|\\bnc\\.exe|ncat|lazagne)"}}
+}

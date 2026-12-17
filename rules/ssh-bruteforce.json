@@ -1,0 +1,11 @@
+{
+  "id": "ssh-bruteforce",
+  "title": "SSH kaba kuvvet denemesi",
+  "level": "high",
+  "mitre": "T1110",
+  "detection": {
+    "sel": {"event": "ssh_auth_fail"},
+    "timeframe": "5m",
+    "threshold": {"group_by": "src_ip", "count": 5}
+  }
+}

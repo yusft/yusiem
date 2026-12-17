@@ -1,0 +1,7 @@
+{
+  "id": "encoded-powershell",
+  "title": "Gizlenmis (encoded) PowerShell komutu",
+  "level": "high",
+  "mitre": "T1059.001",
+  "detection": {"sel": {"cmdline|re": "(?i)powershell.*\\s-e(nc|ncodedcommand)?\\s"}}
+}

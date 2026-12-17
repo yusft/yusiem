@@ -1,0 +1,7 @@
+{
+  "id": "download-pipe-shell",
+  "title": "Indirip kabuga boru (curl/wget | bash)",
+  "level": "high",
+  "mitre": "T1105",
+  "detection": {"sel": {"cmdline|re": "(?i)(curl|wget).*\\|\\s*(sh|bash)"}}
+}

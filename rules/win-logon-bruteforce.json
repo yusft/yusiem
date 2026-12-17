@@ -1,0 +1,11 @@
+{
+  "id": "win-logon-bruteforce",
+  "title": "Windows oturum acma kaba kuvvet",
+  "level": "high",
+  "mitre": "T1110",
+  "detection": {
+    "sel": {"event": "win_logon_fail"},
+    "timeframe": "5m",
+    "threshold": {"group_by": "src_ip", "count": 5}
+  }
+}

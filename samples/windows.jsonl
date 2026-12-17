@@ -1,0 +1,10 @@
+{"Time":"2026-12-16T02:11:01","EventID":4625,"Computer":"PC01","User":"admin","IpAddress":"45.9.12.8"}
+{"Time":"2026-12-16T02:11:08","EventID":4625,"Computer":"PC01","User":"admin","IpAddress":"45.9.12.8"}
+{"Time":"2026-12-16T02:11:15","EventID":4625,"Computer":"PC01","User":"administrator","IpAddress":"45.9.12.8"}
+{"Time":"2026-12-16T02:11:22","EventID":4625,"Computer":"PC01","User":"administrator","IpAddress":"45.9.12.8"}
+{"Time":"2026-12-16T02:11:30","EventID":4625,"Computer":"PC01","User":"administrator","IpAddress":"45.9.12.8"}
+{"Time":"2026-12-16T02:12:05","EventID":4624,"Computer":"PC01","User":"administrator","IpAddress":"45.9.12.8"}
+{"Time":"2026-12-16T02:13:00","EventID":1,"Computer":"PC01","User":"administrator","Image":"C:\\Users\\Public\\mimikatz.exe","CommandLine":"mimikatz.exe sekurlsa::logonpasswords"}
+{"Time":"2026-12-16T02:14:00","EventID":4688,"Computer":"PC01","User":"administrator","Process":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","CommandLine":"powershell -enc SQBFAFgA"}
+{"Time":"2026-12-16T02:20:00","EventID":1102,"Computer":"PC01","User":"administrator"}
+{"Time":"2026-12-16T09:00:00","EventID":4624,"Computer":"PC02","User":"muhasebe","IpAddress":"10.0.0.7"}
